@@ -141,7 +141,7 @@ $request = $requestFactory->create(
 $httpClient->sendRequest($request);
 ```
 
-:bulb: If you are aware of any other - either standardized or vendor-specific - HTTP methods that are used in the wild, please let me know!
+💡 If you are aware of any other - either standardized or vendor-specific - HTTP methods that are used in the wild, please let me know!
 
 ## Changelog
 
