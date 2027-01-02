@@ -31,7 +31,7 @@
     "ergebnis/phpstan-rules": "^2.21.0",
     "ergebnis/phpunit-agent-reporter": "^1.8.1",
     "ergebnis/phpunit-slow-test-detector": "^2.29.0",
-    "ergebnis/rector-config": "~0.10.0",
+    "ergebnis/rector-config": "~0.10.1",
     "phpstan/extension-installer": "^1.4.4",
     "phpstan/phpstan": "^2.4.1",
     "phpstan/phpstan-deprecation-rules": "^2.0.7",
